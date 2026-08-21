@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test / coverage artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Report generation scripts (internal tooling)
+fix_report.py
+rewrite_report.py
+add_tcp_section.py
+update_benchmark.py
+
+# Generated / temporary files
+test_outputs_utf8.txt
+*.docx
+*.tex
+Assignment1_Report.md

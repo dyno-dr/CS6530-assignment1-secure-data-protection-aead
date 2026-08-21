@@ -1,0 +1,20 @@
+KEY = bytes.fromhex(
+    "496e646961206973206120677265617420636f756e74727920746f206c697665"
+)
+
+ALGO = "CHACHA20-POLY1305"
+
+VERSION    = 0x01
+SESSION_ID = bytes.fromhex("00000001")
+
+DIRECTION_SENDER_TO_RECEIVER = 0x01
+DIRECTION_RECEIVER_TO_SENDER = 0x02
+
+
+def build_aad(direction: int) -> bytes:
+    return bytes([VERSION, direction]) + SESSION_ID
+
+
+AAD  = build_aad(DIRECTION_SENDER_TO_RECEIVER)
+HOST = "127.0.0.1"
+PORT = 5001
