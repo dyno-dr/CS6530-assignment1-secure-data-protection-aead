@@ -1,4 +1,4 @@
-# CS6530 Assignment 1 — Secure Data Protection System
+# Secure Data Protection System
 
 > **Authenticated Encryption with Associated Data (AEAD) over TCP**  
 > Dual-algorithm record protection using AES-GCM and ChaCha20-Poly1305, with atomic nonce management, sliding-window replay detection, and a live TCP demo.
